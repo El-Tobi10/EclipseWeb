@@ -1,0 +1,14 @@
+.main-content {
+  min-height: calc(100vh - 64px - 60px);
+}
+
+.footer {
+  background: #0d0d1a;
+  border-top: 1px solid rgba(167,108,255,0.15);
+  padding: 1.2rem;
+  text-align: center;
+  color: rgba(255,255,255,0.35);
+  font-size: 0.85rem;
+}
+.footer a { color: #a76cff; text-decoration: none; }
+.footer a:hover { text-decoration: underline; }

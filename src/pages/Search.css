@@ -1,0 +1,68 @@
+.search-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+.search-heading { font-size: 1.75rem; font-weight: 800; color: #e8e0ff; margin: 0 0 1.5rem; }
+
+.search-form { display: flex; gap: 0.75rem; margin-bottom: 1.5rem; }
+.search-main-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(167,108,255,0.3);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+  max-width: 600px;
+}
+.search-main-input:focus { border-color: #a76cff; }
+.search-main-input::placeholder { color: rgba(255,255,255,0.35); }
+
+.search-submit-btn {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #7c3aed, #a76cff);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.search-submit-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(167,108,255,0.4); }
+
+.genre-filter { margin-bottom: 1.5rem; }
+.genre-label { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin: 0 0 0.6rem; }
+.genre-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.genre-chip {
+  padding: 4px 12px;
+  background: rgba(167,108,255,0.08);
+  border: 1px solid rgba(167,108,255,0.2);
+  border-radius: 20px;
+  color: #c4a0ff;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.genre-chip:hover { background: rgba(167,108,255,0.18); border-color: rgba(167,108,255,0.4); }
+.genre-chip.active { background: rgba(167,108,255,0.3); border-color: #a76cff; color: #fff; }
+
+.search-tabs { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; border-bottom: 1px solid rgba(167,108,255,0.2); }
+.tab {
+  padding: 0.5rem 1.25rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-bottom: -1px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.tab:hover { color: rgba(255,255,255,0.8); }
+.tab.active { color: #a76cff; border-bottom-color: #a76cff; }
+
+.no-results { color: rgba(255,255,255,0.45); font-size: 1rem; text-align: center; padding: 3rem; }

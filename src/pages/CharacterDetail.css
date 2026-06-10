@@ -1,0 +1,18 @@
+.char-img-wrap { max-width: 180px; }
+
+.appearance-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.appearance-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 1rem;
+  background: rgba(255,255,255,0.04);
+  border-radius: 8px;
+  border: 1px solid rgba(167,108,255,0.1);
+  text-decoration: none;
+  color: #e8e0ff;
+  transition: background 0.2s, border-color 0.2s;
+  font-size: 0.9rem;
+}
+.appearance-item:hover { background: rgba(167,108,255,0.1); border-color: rgba(167,108,255,0.3); }
+.appearance-role { font-size: 0.78rem; color: #a76cff; }

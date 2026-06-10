@@ -1,0 +1,19 @@
+.section-title {
+  margin: 2rem 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.section-title h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e8e0ff;
+  white-space: nowrap;
+  margin: 0;
+}
+.section-line {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(167,108,255,0.5), transparent);
+  border-radius: 2px;
+}
