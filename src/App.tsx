@@ -9,6 +9,8 @@ import CharacterDetail from './pages/CharacterDetail';
 import Search from './pages/Search';
 import Favorites from './pages/Favorites';
 import FAQ from './pages/FAQ';
+import Subscription from './pages/Subscription';
+import PaymentCallback from './pages/PaymentCallback';
 import './App.css';
 
 export default function App() {
@@ -26,6 +28,8 @@ export default function App() {
           <Route path="/buscar" element={<Search />} />
           <Route path="/favoritos" element={<Favorites />} />
           <Route path="/faq" element={<FAQ />} />
+          <Route path="/suscripcion" element={<Subscription />} />
+          <Route path="/pago/resultado" element={<PaymentCallback />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

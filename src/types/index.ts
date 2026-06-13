@@ -146,3 +146,28 @@ export interface FavoriteItem {
   type: 'anime' | 'manga';
   score?: number;
 }
+
+export interface SubscriptionPlan {
+  id: string;
+  name: string;
+  price: number;
+  period: 'mensual' | 'anual';
+  description: string;
+  features: string[];
+  badge?: string;
+}
+
+// VULN #3: el estado de suscripción se persiste en localStorage sin ninguna
+// firma criptográfica. Cualquier usuario puede abrir DevTools > Application >
+// Local Storage y cambiar "active": false por "active": true para obtener
+// acceso premium sin haber pagado.
+export interface SubscriptionState {
+  active: boolean;
+  planId: string | null;
+  planName: string | null;
+  subscriptionId: string | null;
+  paymentId: string | null;
+  activatedAt: string | null;
+  expiresAt: string | null;
+  userEmail: string | null;
+}

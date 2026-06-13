@@ -44,6 +44,7 @@ export default function Navbar() {
           <li><Link to="/mangas" onClick={() => setMenuOpen(false)}>Mangas</Link></li>
           <li><Link to="/buscar" onClick={() => setMenuOpen(false)}>Buscar</Link></li>
           <li><Link to="/favoritos" onClick={() => setMenuOpen(false)}>❤️ Favoritos</Link></li>
+          <li><Link to="/suscripcion" onClick={() => setMenuOpen(false)}>⭐ Premium</Link></li>
           <li><Link to="/faq" onClick={() => setMenuOpen(false)}>FAQ</Link></li>
         </ul>
       </div>
